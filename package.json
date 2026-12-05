@@ -10,7 +10,7 @@
     "debug": "0.7.4",
     "minimist": "0.0.8",
     "mime": "1.2.11",
-    "ws": "0.4.31",
+    "ws": "5.2.8",
     "native-dns": "0.4.1"
   },
   "devDependencies": {
